@@ -1,0 +1,28 @@
+# Virtual Environment
+
+venv/
+.env
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# Streamlit cache
+
+.streamlit/secrets.toml
+
+# OS files
+
+.DS_Store
+Thumbs.db
